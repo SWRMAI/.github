@@ -1,5 +1,3 @@
-<div align="center">
-
 ```text
                          .       *       .
              *                            .
@@ -29,5 +27,3 @@
              building useful things, one sideways step at a time
    '----------------------------------------------------------------'
 ```
-
-</div>
